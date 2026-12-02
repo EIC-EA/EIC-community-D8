@@ -68,6 +68,7 @@
     },
     "drupal/group_flex": {
       "3207164 - fatal error when saving after adding an image to an image field in a flex group" : "patches/group_flex/3207164-fatal-error-when-saving-after-adding-an-image-to-an-image-field-in-a-flex-group-24.patch",
+      "PHP 8.2+ deprecated dynamic property allPlugins in GroupVisibilityManager" : "patches/group_flex/php84-dynamic-property-allPlugins.patch",
       "update drupal/group_permissions" : "https://git.drupalcode.org/project/group_flex/-/merge_requests/30.diff"
     },
     "drupal/masquerade": {
