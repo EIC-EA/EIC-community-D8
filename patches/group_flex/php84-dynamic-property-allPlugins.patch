@@ -1,0 +1,16 @@
+--- a/src/Plugin/GroupVisibilityManager.php
++++ b/src/Plugin/GroupVisibilityManager.php
+@@ -12,6 +12,13 @@
+ class GroupVisibilityManager extends DefaultPluginManager {
+ 
+   /**
++   * Cached plugin collection.
++   *
++   * @var \Drupal\group_flex\Plugin\GroupFlexPluginCollection|null
++   */
++  protected $allPlugins;
++
++  /**
+    * Constructs a new GroupVisibilityManager object.
+    *
+    * @param \Traversable $namespaces
