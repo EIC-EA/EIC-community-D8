@@ -89,6 +89,17 @@ if (!\Drupal\Core\Installer\InstallerKernel::installationAttempted() && extensio
       ],
     ],
   ];
+
+  // Let Redis expire keys shortly after Drupal considers them expired, instead
+  // of keeping them for the default permanent TTL. Expired items can still be
+  // explicitly requested for up to one hour.
+  $settings['redis_ttl_offset'] = 3600;
+
+  // Cap the TTL of "permanent" items in the largest cache bins to 5 days so
+  // Redis memory does not keep growing.
+  $settings['redis_perm_ttl_render'] = '5 days';
+  $settings['redis_perm_ttl_dynamic_page_cache'] = '5 days';
+  $settings['redis_perm_ttl_page'] = '5 days';
 }
 
 if ($solr_host = getenv('SOLR_HOST')) {
