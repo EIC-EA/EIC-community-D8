@@ -22,3 +22,10 @@
 /.gitattributes
 .env
 **/.DS_Store
+/anonymize_data/
+/backup_files/
+/db_dumps/
+*.gz
+*.orig
+*.sql
+

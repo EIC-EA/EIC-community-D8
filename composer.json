@@ -95,7 +95,7 @@
         "drupal/raven": "^3.2",
         "drupal/realname": "^2.0-@beta",
         "drupal/redirect": "^1.6",
-        "drupal/redis": "^1.5",
+        "drupal/redis": "^1.11",
         "drupal/restui": "^1.19",
         "drupal/role_delegation": "^1.2",
         "drupal/route_condition": "^2.0",
