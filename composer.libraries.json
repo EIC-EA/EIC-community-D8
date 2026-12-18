@@ -7,7 +7,7 @@
         "version": "4.22.1",
         "type": "drupal-library",
         "dist": {
-          "url": "https://download.ckeditor.com/fakeobjects/releases/fakeobjects_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/fakeobjects_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -19,7 +19,7 @@
         "version": "4.22.1",
         "type": "drupal-library",
         "dist": {
-          "url": "https://download.ckeditor.com/iframe/releases/iframe_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/iframe_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -31,7 +31,7 @@
         "version": "4.22.1",
         "type": "drupal-library",
         "dist": {
-          "url": "https://download.ckeditor.com/link/releases/link_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/link_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -43,7 +43,7 @@
         "version": "4.22.1",
         "type": "drupal-library",
         "dist": {
-          "url": "https://download.ckeditor.com/panelbutton/releases/panelbutton_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/panelbutton_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -55,7 +55,7 @@
         "version": "4.22.1",
         "type": "drupal-library",
         "dist": {
-          "url": "https://download.ckeditor.com/colorbutton/releases/colorbutton_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/colorbutton_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -67,7 +67,7 @@
         "version": "4.22.1",
         "type": "drupal-library",
         "dist": {
-          "url": "https://download.ckeditor.com/font/releases/font_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/font_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -79,7 +79,7 @@
         "version": "4.22.1",
         "type": "drupal-library",
         "dist": {
-          "url": "https://download.ckeditor.com/pagebreak/releases/pagebreak_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/pagebreak_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -94,7 +94,7 @@
           "installer-name": "ckeditor/plugins/div"
         },
         "dist": {
-          "url": "https://download.ckeditor.com/div/releases/div_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/div_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -109,7 +109,7 @@
           "installer-name": "ckeditor/plugins/find"
         },
         "dist": {
-          "url": "https://download.ckeditor.com/find/releases/find_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/find_4.22.1.zip",
           "type": "zip"
         }
       }
@@ -124,7 +124,7 @@
           "installer-name": "selectall"
         },
         "dist": {
-          "url": "https://download.ckeditor.com/selectall/releases/selectall_4.22.1.zip",
+          "url": "libraries-dist/ckeditor/selectall_4.22.1.zip",
           "type": "zip"
         }
       }
