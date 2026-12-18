@@ -1,0 +1,21 @@
+uuid: 6dabd1ca-5f53-4326-b159-e8b9644fde43
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_welcome_message
+    - group.type.call
+  module:
+    - text
+id: group.call.field_welcome_message
+field_name: field_welcome_message
+entity_type: group
+bundle: call
+label: 'Message to users invited to the event'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

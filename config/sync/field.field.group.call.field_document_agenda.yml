@@ -1,0 +1,29 @@
+uuid: a08d38e4-704f-43b9-a9bc-31776d4ba6d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_document_agenda
+    - group.type.call
+    - media.type.eic_document
+id: group.call.field_document_agenda
+field_name: field_document_agenda
+entity_type: group
+bundle: call
+label: 'Agenda & Information'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      eic_document: eic_document
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

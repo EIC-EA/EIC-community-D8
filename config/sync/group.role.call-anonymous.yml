@@ -1,0 +1,15 @@
+uuid: 932d95a8-7a31-4726-a3cc-db3ebdd72607
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+id: call-anonymous
+label: Anonymous
+weight: -102
+internal: true
+audience: anonymous
+group_type: call
+permissions_ui: true
+permissions:
+  - 'view group'

@@ -1,0 +1,29 @@
+uuid: d9db5ffa-1b27-4880-8bdb-4620e30d9199
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_header_visual
+    - group.type.call
+    - media.type.image
+id: group.call.field_header_visual
+field_name: field_header_visual
+entity_type: group
+bundle: call
+label: 'Banner Image'
+description: 'Banner to be used on the event site landing page. Aspect ratio to respect is 16:9 . The minimum image resolution: 940x528 px and Maximum upload size: 2MB.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

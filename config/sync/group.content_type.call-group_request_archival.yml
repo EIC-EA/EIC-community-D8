@@ -1,0 +1,18 @@
+uuid: e0cdeeca-8d3a-4ee0-a7cd-0dade38cdc65
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+  module:
+    - eic_flags
+    - user
+id: call-group_request_archival
+label: 'Call: Group Archival Request'
+description: 'Request the archival of a group'
+group_type: call
+content_plugin: group_request_archival
+plugin_config:
+  group_cardinality: 0
+  entity_cardinality: 0
+  use_creation_wizard: false

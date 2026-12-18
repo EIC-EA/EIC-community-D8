@@ -1,0 +1,17 @@
+uuid: bc6ea62b-cb36-4d9c-9214-410cce5ca1a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+  enforced:
+    config:
+      - user.role.security_admin
+id: call-ef70a019f
+label: 'Security Admin'
+weight: -4
+internal: true
+audience: outsider
+group_type: call
+permissions_ui: false
+permissions: {  }

@@ -1,0 +1,29 @@
+uuid: 05d3e64c-5ca6-4c50-9b98-9afa2f345fc4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_funding_source
+    - group.type.call
+    - taxonomy.vocabulary.funding_source
+id: group.call.field_funding_source
+field_name: field_funding_source
+entity_type: group
+bundle: call
+label: 'Funding source'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      funding_source: funding_source
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

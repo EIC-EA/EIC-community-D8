@@ -1,0 +1,18 @@
+uuid: d8abe4e3-4168-4894-bc1d-624826601b4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+  module:
+    - eic_share_content
+    - node
+id: call-group_shared_content
+label: 'Call: Group Shared content'
+description: 'Adds shared content to groups.'
+group_type: call
+content_plugin: group_shared_content
+plugin_config:
+  group_cardinality: 0
+  entity_cardinality: 1
+  use_creation_wizard: false

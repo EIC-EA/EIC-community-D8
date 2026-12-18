@@ -1,0 +1,17 @@
+uuid: 81ccc254-40cf-46ef-be5a-2341b0b19888
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.project
+  enforced:
+    config:
+      - user.role.security_admin
+id: project-ef70a019f
+label: 'Security Admin'
+weight: -4
+internal: true
+audience: outsider
+group_type: project
+permissions_ui: false
+permissions: {  }

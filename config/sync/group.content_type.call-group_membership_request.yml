@@ -1,0 +1,18 @@
+uuid: 1216c2f2-5b96-4414-9bfa-38d015c62dc0
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+  module:
+    - grequest
+    - user
+id: call-group_membership_request
+label: 'Call: Group membership request'
+description: 'Adds users as requesters for the group.'
+group_type: call
+content_plugin: group_membership_request
+plugin_config:
+  group_cardinality: 0
+  entity_cardinality: 1
+  use_creation_wizard: false

@@ -1,0 +1,19 @@
+uuid: af71978c-c038-4cb1-9c16-87ab4bb0e699
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+    - node.type.wiki_page
+  module:
+    - gnode
+    - node
+id: call-group_node-wiki_page
+label: 'Call: Group node (Wiki Page)'
+description: 'Adds <em class="placeholder">Wiki Page</em> content to groups both publicly and privately.'
+group_type: call
+content_plugin: 'group_node:wiki_page'
+plugin_config:
+  group_cardinality: 0
+  entity_cardinality: 1
+  use_creation_wizard: false

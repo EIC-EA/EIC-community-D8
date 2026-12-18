@@ -1,0 +1,21 @@
+uuid: 2273ef94-baad-4d93-9865-57028c7855bf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_body
+    - group.type.call
+  module:
+    - text
+id: group.call.field_body
+field_name: field_body
+entity_type: group
+bundle: call
+label: Description
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

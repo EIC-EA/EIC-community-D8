@@ -1,0 +1,17 @@
+uuid: 60625e60-8222-4ea8-9bb0-3cb43968cacc
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.organisation
+  enforced:
+    config:
+      - user.role.security_admin
+id: organisation-ef70a019f
+label: 'Security Admin'
+weight: -4
+internal: true
+audience: outsider
+group_type: organisation
+permissions_ui: false
+permissions: {  }

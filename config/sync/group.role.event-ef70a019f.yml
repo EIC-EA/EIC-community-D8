@@ -1,0 +1,17 @@
+uuid: 7583c586-d599-4224-84a9-fca2b8d81bc5
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.event
+  enforced:
+    config:
+      - user.role.security_admin
+id: event-ef70a019f
+label: 'Security Admin'
+weight: -4
+internal: true
+audience: outsider
+group_type: event
+permissions_ui: false
+permissions: {  }

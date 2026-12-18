@@ -1,0 +1,17 @@
+uuid: 44a8d78a-7421-44f6-a8ea-0018b50a5819
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+  enforced:
+    config:
+      - user.role.sensitive
+id: call-9ba2627b5
+label: 'Sensitive content administrator'
+weight: -3
+internal: true
+audience: outsider
+group_type: call
+permissions_ui: false
+permissions: {  }

@@ -1,0 +1,19 @@
+uuid: 85d8bf3f-b1a6-45cb-9ac2-d545bcbb7648
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_organised_by
+    - group.type.call
+id: group.call.field_organised_by
+field_name: field_organised_by
+entity_type: group
+bundle: call
+label: 'Organised by'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

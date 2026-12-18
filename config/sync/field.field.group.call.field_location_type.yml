@@ -1,0 +1,23 @@
+uuid: d1be3176-16eb-4217-a28b-d066a621587e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_location_type
+    - group.type.call
+  module:
+    - options
+id: group.call.field_location_type
+field_name: field_location_type
+entity_type: group
+bundle: call
+label: 'Location type'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: on_site
+default_value_callback: ''
+settings: {  }
+field_type: list_string

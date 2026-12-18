@@ -1,0 +1,19 @@
+uuid: 9289444b-52dc-4e24-a991-13a389fd78c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group_content.invitee_mail
+    - group.content_type.call-group_invitation
+id: group_content.call-group_invitation.invitee_mail
+field_name: invitee_mail
+entity_type: group_content
+bundle: call-group_invitation
+label: 'Invitee mail'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

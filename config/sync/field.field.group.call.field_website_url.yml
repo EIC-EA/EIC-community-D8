@@ -1,0 +1,23 @@
+uuid: fb598b93-92db-4f83-a989-08f4cfa4baf8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_website_url
+    - group.type.call
+  module:
+    - link
+id: group.call.field_website_url
+field_name: field_website_url
+entity_type: group
+bundle: call
+label: 'Website URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

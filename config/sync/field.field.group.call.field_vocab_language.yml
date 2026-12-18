@@ -1,0 +1,29 @@
+uuid: 36d0bfdc-d568-438d-81cd-2dab5d3063bb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_vocab_language
+    - group.type.call
+    - taxonomy.vocabulary.languages
+id: group.call.field_vocab_language
+field_name: field_vocab_language
+entity_type: group
+bundle: call
+label: Language
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      languages: languages
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

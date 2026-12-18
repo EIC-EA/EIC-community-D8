@@ -1,0 +1,19 @@
+uuid: 4a84360d-e621-444d-8621-b175079055e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+    - node.type.document
+  module:
+    - gnode
+    - node
+id: call-group_node-document
+label: 'Call: Group node (Document)'
+description: 'Adds <em class="placeholder">Document</em> content to groups both publicly and privately.'
+group_type: call
+content_plugin: 'group_node:document'
+plugin_config:
+  group_cardinality: 0
+  entity_cardinality: 1
+  use_creation_wizard: false

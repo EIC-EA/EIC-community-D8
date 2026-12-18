@@ -1,0 +1,19 @@
+uuid: 452e4395-26ef-47e9-bc60-f7a4c4cce473
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+    - node.type.story
+  module:
+    - gnode
+    - node
+id: call-group_node-story
+label: 'Call: Group node (Story)'
+description: 'Adds <em class="placeholder">Story</em> content to groups both publicly and privately.'
+group_type: call
+content_plugin: 'group_node:story'
+plugin_config:
+  group_cardinality: 0
+  entity_cardinality: 1
+  use_creation_wizard: false

@@ -1,0 +1,29 @@
+uuid: b50db2d4-4896-4502-b16e-ca09d7fbb636
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_vocab_event_type
+    - group.type.call
+    - taxonomy.vocabulary.global_event_type
+id: group.call.field_vocab_event_type
+field_name: field_vocab_event_type
+entity_type: group
+bundle: call
+label: 'Event type'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      global_event_type: global_event_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

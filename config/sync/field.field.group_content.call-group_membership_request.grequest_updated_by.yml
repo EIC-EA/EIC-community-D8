@@ -1,0 +1,21 @@
+uuid: 39e47fd8-d716-4610-830e-bb397f0f7c56
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group_content.grequest_updated_by
+    - group.content_type.call-group_membership_request
+id: group_content.call-group_membership_request.grequest_updated_by
+field_name: grequest_updated_by
+entity_type: group_content
+bundle: call-group_membership_request
+label: 'Approved/Rejected by'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:user'
+  handler_settings: {  }
+field_type: entity_reference

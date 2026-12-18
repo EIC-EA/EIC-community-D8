@@ -1,0 +1,17 @@
+uuid: 39a3577e-79f9-452d-9b0f-02f86554cc73
+langcode: en
+status: true
+dependencies:
+  config:
+    - group.type.call
+  enforced:
+    config:
+      - user.role.service_authentication
+id: call-4c7e676f7
+label: 'Service authentication'
+weight: -6
+internal: true
+audience: outsider
+group_type: call
+permissions_ui: false
+permissions: {  }

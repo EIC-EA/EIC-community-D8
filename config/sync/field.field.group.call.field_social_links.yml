@@ -1,0 +1,30 @@
+uuid: b0ae2dda-06fe-4372-90fc-4cb4e304e409
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.group.field_social_links
+    - group.type.call
+  module:
+    - social_link_field
+id: group.call.field_social_links
+field_name: field_social_links
+entity_type: group
+bundle: call
+label: 'Social links'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    link: ''
+    social: facebook
+  -
+    link: ''
+    social: twitter
+  -
+    link: ''
+    social: linkedin
+default_value_callback: ''
+settings: {  }
+field_type: social_links
